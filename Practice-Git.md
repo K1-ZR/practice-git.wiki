@@ -75,5 +75,9 @@ git branch -d [branch name]
 ```
 ## Remote server
 remote server (usually called as Origin)  
-push &#x2191;  &#x2193; pull
+push &#x2191;  &#x2193; pull  
 local directory
+* clone existing remote repo to your local directory
+```shell
+git clone [link address]
+```
