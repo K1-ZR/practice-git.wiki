@@ -17,5 +17,8 @@ git init
 git status
 ```
 # Submit a change
-Any change in directory &#x27F6; Stage &#x27F6; Commit
+Any change in directory    &#x27F6;    Stage    &#x27F6;    Commit  
+Staged changes means that Git tracks them  
+Commited changes that Git archives them
+
 
