@@ -74,6 +74,6 @@ git merge [branch name]
 git branch -d [branch name]
 ```
 ## Remote server
-remote server (usually called as Origin)
+remote server (usually called as Origin)  
 push &#x2191;  &#x2193; pull
 local directory
