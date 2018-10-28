@@ -23,8 +23,7 @@ the **committed** changes means Git archives them
 * Staging a change
 ```shell
 git add [file name]
-        -A #all files
-        --all #all files
+        -A or --all #all files
 ```
 * committing a change
 ```shell
@@ -39,9 +38,40 @@ git log
 ```shell
 git diff HEAD
 ```
-* show difference between staged changes and HEAD.
+* showing difference between staged changes and HEAD.
 ```shell
 git diff HEAD --Staged
 ```
 ## Undo changes
-* 
+* staging changes
+* show difference between unstaged changes and HEAD. HEAD is the last commit by default.
+```shell
+git reset [filename]
+```
+* Fetching the last commit of the file
+```shell
+git checkout -- [filename]
+```
+## Branching
+* create a branch. What Git does is cloning your current branch.
+```shell
+git branch [branch name]
+```
+* list branches
+```shell
+git branch
+```
+* jump to a branch. What Git does is fetching the branch.
+```shell
+git checkout [branch name]
+```
+* merging the branch to master
+```shell
+git checkout master
+git merge [branch name]
+```
+* delete a branch
+```shell
+git branch -d [branch name]
+```
+## Remote server
