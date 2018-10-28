@@ -43,8 +43,7 @@ git diff HEAD
 git diff HEAD --Staged
 ```
 ## Undo changes
-* staging changes
-* show difference between unstaged changes and HEAD. HEAD is the last commit by default.
+* unstaging changes
 ```shell
 git reset [filename]
 ```
@@ -75,3 +74,6 @@ git merge [branch name]
 git branch -d [branch name]
 ```
 ## Remote server
+remote server (usually called as Origin)
+push &#x2191;  &#x2193; pull
+local directory
