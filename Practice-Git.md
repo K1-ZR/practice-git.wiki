@@ -154,4 +154,4 @@ git bisect bad
 git bisect good <commit_hash_string>
 ```
 Git suggest the next commit that needs to be checked. This process will be repeated 
-until Git narrows down to the problematic commit.
+until Git narrows commits down to the problematic commit.
