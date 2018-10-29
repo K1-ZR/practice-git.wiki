@@ -1,4 +1,5 @@
 I use this Wiki page to store and organize what I learned about Git. 
+A short guide can be found [here](https://guides.github.com/introduction/git-handbook/).
 ## Installation
 * install Git from [here](https://git-scm.com/).
 ## Start
