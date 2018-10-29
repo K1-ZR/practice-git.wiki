@@ -1,1 +1,0 @@
-[go to top](https://github.com/K1-ZR/practice-git/wiki/Practice-Git#installation)
