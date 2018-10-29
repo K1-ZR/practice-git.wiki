@@ -21,7 +21,7 @@ git status
 git help [keyword]
 #        blame
 ```
-## Submitting a change
+## Submit a change
 Any change in directory    &#x27F6;    Stage    &#x27F6;    Commit  
 the **staged** changes means Git tracks them  
 the **committed** changes means Git archives them
@@ -38,7 +38,7 @@ git commit -m '<message>'
 ```shell
 git log
 ```
-## Showing changes
+## Show changes
 * showing the changes happened in a commit
 ```shell
 git show <commit_hash_string>
@@ -65,7 +65,7 @@ git reset <file_name>
 ```shell
 git checkout -- <file_name>
 ```
-## Branching
+## Branch
 * create a branch. What Git does is cloning your current branch.
 ```shell
 git branch <branch_name>
