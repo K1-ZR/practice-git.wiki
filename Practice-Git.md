@@ -33,11 +33,11 @@ git add <file name>
 ```shell
 git commit -m '<message>'
 ```
+## Show changes
 * show previous commits
 ```shell
 git log
 ```
-## Show changes
 * show the changes happened in a commit
 ```shell
 git show <commit_hash_string>
