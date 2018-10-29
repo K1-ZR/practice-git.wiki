@@ -2,7 +2,7 @@ I use this Wiki page stores and organizes what I learned about Git.
 ## Installation
 * install Git from [here](https://git-scm.com/).
 ## Start
-* changing the directory
+* change directory
 ```shell
 cd <repo_dir>
 ```
