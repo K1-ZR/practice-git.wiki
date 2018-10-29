@@ -42,7 +42,7 @@ git log
 ```shell
 git show <commit_hash_string>
 ```
-* show difference between unstaged changes and HEAD. HEAD is the last commit by default.
+* show difference between unstaged changes and HEAD. HEAD is the tip of the current branch.
 ```shell
 git diff HEAD
 ```
