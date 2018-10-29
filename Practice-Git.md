@@ -26,7 +26,8 @@ the **committed** changes means Git archives them
 * Stage a change
 ```shell
 git add <file name>
-#       -A or --all #all files
+#       -A or --all 
+#       all files
 ```
 * commit a change
 ```shell
