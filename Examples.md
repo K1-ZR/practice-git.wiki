@@ -31,10 +31,13 @@ git push --set-upstream origin <branch_name>
 ```shell
 # change into the `my-repo` directory
 cd <repo_dir>
+
 # initialize Git
 git init 
+
 # stage changes
 git add <file_name>
+
 # take a snapshot of the staging area
 git commit -m '<message>'
 
@@ -48,6 +51,7 @@ git push --set-upstream origin master
 ```shell
 # change into the `repo` directory
 cd repo
+
 # update all remote tracking branches, and the currently checked out branch
 git pull
 
@@ -58,8 +62,10 @@ git checkout <branch_name>
 
 # stage the changed file
 git add <file_name>
+
 # take a snapshot of the staging area
 git commit -m '<message>'
+
 # push changes to the remote server
 git push
 ```
