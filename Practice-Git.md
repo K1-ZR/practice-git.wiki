@@ -6,7 +6,7 @@ This Wiki stores what I learned about Git.
 ## Start
 * changing the directory
 ```shell
-cd <repo dir>
+cd <repo_dir>
 ```
 * initializing Git 
 ```shell
