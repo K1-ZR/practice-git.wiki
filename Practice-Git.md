@@ -20,7 +20,7 @@ git help [keyword]
 #        blame
 ```
 ## Submit a change
-Any change in directory    &#x27F6;    Stage    &#x27F6;    Commit  
+Any changes in directory    &#x27F6;    Stage    &#x27F6;    Commit  
 the **staged** changes means Git tracks them  
 the **committed** changes means Git archives them
 * Stage a change
