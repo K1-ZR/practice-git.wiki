@@ -6,15 +6,15 @@ I use this Wiki page stores and organizes what I learned about Git.
 ```shell
 cd <repo_dir>
 ```
-* initializing Git 
+* initialize Git 
 ```shell
 git init
 ```
-* checking git status, it is always useful
+* check git status, it is always useful
 ```shell
 git status
 ```
-* getting help
+* get help
 ```shell
 git help [keyword]
 #        blame
@@ -23,21 +23,21 @@ git help [keyword]
 Any change in directory    &#x27F6;    Stage    &#x27F6;    Commit  
 the **staged** changes means Git tracks them  
 the **committed** changes means Git archives them
-* Staging a change
+* Stage a change
 ```shell
 git add <file name>
 #       -A or --all #all files
 ```
-* committing a change
+* commit a change
 ```shell
 git commit -m '<message>'
 ```
-* showing previous commits
+* show previous commits
 ```shell
 git log
 ```
 ## Show changes
-* showing the changes happened in a commit
+* show the changes happened in a commit
 ```shell
 git show <commit_hash_string>
 ```
@@ -45,11 +45,11 @@ git show <commit_hash_string>
 ```shell
 git diff HEAD
 ```
-* showing difference between staged changes and HEAD.
+* show the difference between staged changes and HEAD.
 ```shell
 git diff HEAD --staged
 ```
-* Showing who made the changes
+* Show who made the changes
 ```shell
 git blame <file_name> -L<line_number>
 #                     -L<start_line_number, end_line_number>
@@ -59,12 +59,12 @@ git blame <file_name> -L<line_number>
 ```shell
 git reset <file_name>
 ```
-* Fetching the last commit of the file
+* Fetch the last commit of the file
 ```shell
 git checkout -- <file_name>
 ```
 ## Branch
-* create a branch. What Git does is cloning your current branch.
+* create a branch. Git clones your current branch.
 ```shell
 git branch <branch_name>
 ```
@@ -72,11 +72,11 @@ git branch <branch_name>
 ```shell
 git branch
 ```
-* jump to a branch. What Git does is fetching the branch.
+* jump to a branch. Git fetches the last commit of the branch.
 ```shell
 git checkout <branch_name>
 ```
-* merging the branch to master
+* merge the branch to master
 ```shell
 git checkout master
 git merge <branch_name>
@@ -89,18 +89,18 @@ git branch -d <branch_name>
 remote server (usually called as Origin)  
 push &#x2191;  &#x2193; pull  
 local directory
-* cloning an existing remote repo to your local directory
+* clone an existing remote repo to your local directory
 ```shell
 git clone <remote_URL>
 # it makes a directory with the repo name
 ```
-* adding a remote server to your local directory
+* add a remote server to your local directory
 multiple remote can be added to a local directory
 ```shell
 git remote add <remote_name> <remote_URL>
 #               Origin
 ```
-* getting info about remote
+* get info about remote
 ```shell
 git remote [-V]
 ```
@@ -133,7 +133,7 @@ git show <tag_name>
 ```shell
 git push Origin <tag_name>
 ```
-* fetching a tag
+* fetch a tag
 ```shell
 git checkout <tag_name>
 ```
@@ -145,11 +145,11 @@ it uses bisect (binary search commit)
 git bisect start
 ```
 ```shell
-# telling Git that the current commit is bad
+# tell Git that the current commit is bad
 git bisect bad
 ```
 ```shell
-# telling Git the good commit
+# tell Git the good commit
 git bisect good <commit_hash_string>
 ```
 Git suggest the next commit that needs to be checked. This process will be repeated 
