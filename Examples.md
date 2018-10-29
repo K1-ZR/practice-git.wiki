@@ -1,7 +1,9 @@
+The following examples are copied from [here](https://guides.github.com/introduction/git-handbook/).
+
 ## Contribute to an existing repository
 ```shell
 # download a repository on a remote server to your local machine
-# this make a repo dir in your local machine
+# this makes a repo dir in your local machine
 git clone <remote address>
 
 # change into the `repo` directory
@@ -39,7 +41,7 @@ git commit -m '<message>'
 # provide a remote server for it
 git remote add origin <remote_address>
 
-# push changes to remote server
+# push changes to the remote server
 git push --set-upstream origin master
 ```
 ## Contribute to an existing branch on GitHub
@@ -58,6 +60,6 @@ git checkout <branch_name>
 git add <file_name>
 # take a snapshot of the staging area
 git commit -m '<message>'
-# push changes to remote server
+# push changes to the remote server
 git push
 ```
