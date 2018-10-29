@@ -1,4 +1,4 @@
-This Wiki page stores what I learned about Git. 
+This Wiki page stores and organize what I learned about Git. 
 ## Installation
 * installing Git from [here](https://git-scm.com/).
 ## Start
