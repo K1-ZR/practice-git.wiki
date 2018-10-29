@@ -7,4 +7,4 @@
 [Branch](https://github.com/K1-ZR/practice-git/wiki#branch)  
 [Remote server](https://github.com/K1-ZR/practice-git/wiki#remote_server)  
 [Tag](https://github.com/K1-ZR/practice-git/wiki#tag)  
-[Submitting a change](https://github.com/K1-ZR/practice-git/wiki#submitting-a-change) 
+[Bug search](https://github.com/K1-ZR/practice-git/wiki#bug_search) 
