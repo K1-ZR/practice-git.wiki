@@ -47,7 +47,7 @@ git diff HEAD
 ```
 * showing difference between staged changes and HEAD.
 ```shell
-git diff HEAD --Staged
+git diff HEAD --staged
 ```
 * Showing who made the changes
 ```shell
