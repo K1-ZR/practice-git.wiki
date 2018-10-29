@@ -1,6 +1,6 @@
 I use this Wiki page stores and organizes what I learned about Git. 
 ## Installation
-* installing Git from [here](https://git-scm.com/).
+* install Git from [here](https://git-scm.com/).
 ## Start
 * changing the directory
 ```shell
