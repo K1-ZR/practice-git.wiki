@@ -99,7 +99,7 @@ git clone <remote_URL>
 multiple remote can be added to a local directory
 ```shell
 git remote add <remote_name> <remote_URL>
-#               Origin
+#               origin
 ```
 * get info about remote
 ```shell
