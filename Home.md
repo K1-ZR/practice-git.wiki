@@ -87,7 +87,7 @@ git merge <branch_name>
 git branch -d <branch_name>
 ```
 ## Remote server
-remote server (usually called as Origin)  
+remote server (usually called as origin)  
 push &#x2191;  &#x2193; pull  
 local directory
 * clone an existing remote repo to your local directory
@@ -107,13 +107,13 @@ git remote [-V]
 ```
 * pull changes to a local directory
 ```shell
-git pull Origin master
-# pull from Origin remote, master branch
+git pull origin master
+# pull from origin remote, master branch
 ```
 * push changes to a remote server
 ```shell
-git push Origin master
-# push to Origin remote, master branch
+git push origin master
+# push to origin remote, master branch
 ```
 ## Tag
 Its difference with the branch is that you cannot commit to a tag.
@@ -132,7 +132,7 @@ git show <tag_name>
 ```
 * push a tag to remote
 ```shell
-git push Origin <tag_name>
+git push origin <tag_name>
 ```
 * fetch a tag
 ```shell
