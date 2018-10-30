@@ -8,6 +8,12 @@ cd <repo_dir>
 # initialize Git
 git init 
 
+# stage changes
+git add <file_name>
+
+# take a snapshot of the staging area
+git commit -m '<message>'
+
 # provide a remote server for it
 git remote add origin <remote_address>
 
