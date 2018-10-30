@@ -101,6 +101,10 @@ multiple remote can be added to a local directory
 git remote add <remote_name> <remote_URL>
 #               origin
 ```
+* remove a remote
+```shell
+git remote rm <remote_name>
+```
 * get info about remote
 ```shell
 git remote [-V]
