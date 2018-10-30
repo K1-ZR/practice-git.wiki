@@ -1,5 +1,25 @@
 The following examples are copied from [here](https://guides.github.com/introduction/git-handbook/).
+## Publishing an existing repository on a remote server
+* First, create a new repository on remote serve without README, .gitignore or License. 
+```shell
+# change into the `my-repo` directory
+cd <repo_dir>
 
+# initialize Git
+git init 
+
+# stage changes
+git add <file_name>
+
+# take a snapshot of the staging area
+git commit -m '<message>'
+
+# provide a remote server for it
+git remote add origin <remote_address>
+
+# push changes to the remote server
+git push --set-upstream origin master
+```
 ## Contribute to an existing repository
 ```shell
 # download a repository on a remote server to your local machine
@@ -25,27 +45,6 @@ git commit -m '<message>'
 
 # push changes to the remote server
 git push --set-upstream origin <branch_name>
-```
-## Publishing an existing repository on a remote server
-* First, create a new repository on remote serve without README, .gitignore or License. 
-```shell
-# change into the `my-repo` directory
-cd <repo_dir>
-
-# initialize Git
-git init 
-
-# stage changes
-git add <file_name>
-
-# take a snapshot of the staging area
-git commit -m '<message>'
-
-# provide a remote server for it
-git remote add origin <remote_address>
-
-# push changes to the remote server
-git push --set-upstream origin master
 ```
 ## Contribute to an existing branch on GitHub
 ```shell
