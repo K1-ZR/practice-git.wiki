@@ -116,8 +116,10 @@ git pull origin master
 ```
 * push changes to a remote server
 ```shell
-git push origin master
+git push [--all | --mirror] origin master
 # push to origin remote, master branch
+# -- all : Push all branches (i.e. refs under refs/heads/)
+# --mirror : all refs under refs/ (which includes but is not limited to refs/heads/, refs/remotes/, and refs/tags/)
 ```
 ## Tag
 Its difference with the branch is that you cannot commit to a tag.
